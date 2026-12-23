@@ -1,0 +1,36 @@
+onboarding = false
+# herdr configuration
+# ~/.config/herdr/config.toml
+# 既定値からの差分のみ記載（未記載は herdr --default-config の既定に従う）
+
+[keys]
+# tmux と同じ prefix に合わせる
+prefix = "ctrl+t"
+
+# デタッチを tmux 既定（prefix+d）に合わせる（Herdr 既定は prefix+q）
+detach = "prefix+d"
+
+# ウィンドウ切替を tmux の prefix+C-h / C-l に合わせる（Herdr ではタブ=ウィンドウ相当）
+previous_tab = "prefix+ctrl+h"
+next_tab = "prefix+ctrl+l"
+
+# ペイン移動 h/j/k/l は Herdr 既定が tmux と同一のため未記載（そのまま使える）
+
+# 分割: tmux では - が上下、| が左右。
+# 向きが逆だったら split_horizontal と split_vertical の値を入れ替える。
+# | は shift 必須で端末依存が出やすいため、同じ物理キーの \ を割当。
+split_horizontal = "prefix+minus"     # 上下（スタック）
+split_vertical = "prefix+backslash"   # 左右
+
+# ペイン回転を prefix なし ctrl+o に（tmux と同じ操作感）。
+# Herdr 内で ctrl+o を占有する点に注意（シェルの ctrl+o は使えなくなる）。
+cycle_pane_next = "ctrl+o"
+
+# ワークスペースをインデックスで切替（prefix+shift+1..9）
+switch_workspace = "prefix+shift+1..9"
+
+# --- git worktree をそのまま扱う（Zed の worktree 切替相当） ---
+# 既存 worktree を workspace として開く（Herdr 既定は未割当）
+open_worktree = "prefix+shift+o"
+# 新規 worktree 作成は既定の prefix+shift+g、worktree 一覧の切替は
+# workspace_picker（prefix+w）/ goto（prefix+g）が既定で使える。

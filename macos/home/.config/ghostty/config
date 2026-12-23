@@ -1,0 +1,22 @@
+# テーマ
+theme = "TokyoNight"
+
+# フォント
+font-family = "PlemolJP Console NF"
+font-size = 13
+font-thicken = true
+font-thicken-strength = 128
+
+# 背景透過
+background-opacity = 0.9
+background-opacity-cells = true
+
+# 非アクティブペインを暗く
+unfocused-split-opacity = 0.7
+
+# カーソル
+cursor-opacity = 0.8
+cursor-color = ffffff
+
+# CladueCodeで改行をバインディング
+keybind = shift+enter=text:\n
