@@ -1,0 +1,3 @@
+# 名前・メールアドレス・会社用の設定は ~/.gitconfig.local に書く（リポジトリには入れない）
+[include]
+	path = ~/.gitconfig.local
